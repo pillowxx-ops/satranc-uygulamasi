@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+
+# setup_data.py ile indirilen / uygulamanın kendi ürettiği dosyalar
+engine/
+data/
+assets/pieces/
+assets/sounds/
